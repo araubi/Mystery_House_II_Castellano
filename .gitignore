@@ -1,0 +1,9 @@
+*.cas
+*.CAS
+*.rom
+*.ROM
+*.tsx
+*.wav
+out/
+__pycache__/
+*_listado_*.txt
